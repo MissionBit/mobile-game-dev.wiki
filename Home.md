@@ -19,3 +19,11 @@ https://docs.google.com/a/missionbit.com/spreadsheets/d/1fbh7O8OnMg28HC43v9oQ06T
 ###Expectations from students
 * Learn from your instructors and peers
 * Collaborate and help eachother build the best games possible
+
+###Resources and Links
+* (libGDX wiki)[https://github.com/libgdx/libgdx/wiki]
+* (Mission Bit Game Dev IRC channel)[http://webchat.freenode.net/?channels=missionbitgamedev]
+* (Piazza)[http://piazza.com/mission_bit/summer2014/mgd] - you should have gotten an invitation to join the class
+* Your instructors and mentors
+* Your peers
+* Google & StackOverflow!
