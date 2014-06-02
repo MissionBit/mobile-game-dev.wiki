@@ -1,4 +1,4 @@
-If you're familiar with Git and Github, you can skip this section! 
+If you're familiar with Git and Github, you can skip this section!
 
 We're going to be using Git, which is a tool that tracks changes in your code over time. This is useful if you ever want to roll back to a previous version of your code, merge the changes that another person made, keep a detailed history of your work, and many other things. Github, on the other hand, is a service which hosts your Git repositories online and makes it easy for you to share them.
 
