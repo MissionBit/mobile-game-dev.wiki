@@ -8,7 +8,7 @@ Now that you have a better idea of how some popular games are constructed, let's
 * Round 1 (dynamic): Your game must have a _race to the end_ dynamic. Players start at point A, and the first to point B wins.
   * Traps and trolls - reach the end of the maze with different routes. There are obstacles that send you back to the beginning, and people can collect items or "troll tools" which can make the other people blind, give them mirror image, or affect their gameplay. Once you reach the goal, scores are compared, which are composed of coins collected, and trolling others.
   * Obstacle course on an island - theres a dinosaur chasing you to your boat. Pogo sticks make you go faster, traps speed you up. Collect coins to buy different maps and themes, different character appearances. Your score is the time it takes, best 2 out of 3 with another person.
-  * The Runs - need to go to the bathroom with a time limit. Obstacles like groups of children, benches, fences. You can climb, jump, or shove people. Exertion limit will make you poo if you jump too much, and as time runs out, you start waddling slower.
+  * The Runs - You're in a part and you need to go to the bathroom with a time limit. Obstacles like groups of children, benches, fences. You can climb, jump, or shove people. Exertion limit will make you poo if you jump too much, and as time runs out, you start waddling slower.
   * Generic driving game - be the last one to get to a point. push others to the front with portals and items.
 * Round 2 (mechanic): Your game must use items in some way. Players can walk and pick up items, but the amount, action, and value of the items is up to you.
 * Round 3 (theme): Your game must involve dinosaurs and pogo sticks.
