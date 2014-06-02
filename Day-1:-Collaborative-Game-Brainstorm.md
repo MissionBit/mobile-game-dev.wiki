@@ -1,6 +1,10 @@
 Now that you have a better idea of how some popular games are constructed, let's take a shot at coming up with some ourselves. You'll be in groups of 3 and each round will be 5 minutes long. There are some constraints for the game, but everything else is open for you to decide! Try to come up with as many of the fundamental game components (game state, player/avatars, mechanics, dynamics, goals, theme) we discussed as possible. The game design process involves a lot of testing and refining, so these ideas won't be polished and ready to play, but they will hopefully be ready for you to implement and playtest. If you're having trouble coming up with an idea in 5 minutes, try thinking about more outrageous and wild ideas and build off of your group's suggestions. (This is a tried and true method used by design firms like IDEO so have at it!)
 
-* Round 0 (goal): Your game must involve getting the highest score possible before a timer runs out. 
+* Round 0 (goal): Your game must involve getting the highest score possible before a timer runs out.
+  * Completed as many arithmetic problems as possible in a minute. Answers are multiple choice and the point values for each problem increase as you get a streak.
+  * Find as many words as possible in 2 minutes in a grid of scrambled letters. You can move in all directions to highlight a word, and you get points based on the letter values. Bonus points for finding all the words in the theme.
+  * Someone kidnaps your pet and locks you in a room. You have 1 minute to find the 5 items in your room and escape otherwise the room explodes. The next room has more items, and finding a dinosaur or pogo stick has special powers
+  * Click a button as many times a possible to get points! Powerups and extra clickers cost clicks but increase your click rate.
 * Round 1 (dynamic): Your game must have a _race to the end_ dynamic. Players start at point A, and the first to point B wins.
 * Round 2 (mechanic): Your game must use items in some way. Players can walk and pick up items, but the amount, action, and value of the items is up to you.
 * Round 3 (theme): Your game must involve dinosaurs and pogo sticks.
