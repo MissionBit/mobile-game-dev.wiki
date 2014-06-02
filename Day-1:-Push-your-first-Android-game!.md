@@ -20,6 +20,6 @@ Now you can plug your android phone into your laptop - remember when you turn th
 
 Now you can start to compile the Android app by pushing the green triangle button on the top bar. There will be a "Choose Device" prompt that pops up, so check the "Use same device for future launches" box and hit OK. If everything went well, the game should pop up onto your phone screen. Congratulations you just pushed your first Android game! :+1:
 
-You'll notice that this is a very simple clone of flappy bird, albeit with different graphics and sounds. For the curious, you can explore the code in Android Studio by opening the `theplanethatcouldntflygood/core/src/com.badlogicgames.plane/PlaneGame.java` file. Don't worry if none of this makes sense yet, we'll be going over all of this very soon!
+For those who are curious, you can explore the code in Android Studio by opening the `theplanethatcouldntflygood/core/src/com.badlogicgames.plane/PlaneGame.java` file - its only 237 lines! Don't worry if none of this code makes sense yet, we'll be going over all of this very soon!
 
-Once you finish this, you can move on to the Git setup section.
+Once you finish this, you can move on to the [Git setup section](https://github.com/MissionBit/mobile-game-dev/wiki/Day-1:-Setup-Git).
