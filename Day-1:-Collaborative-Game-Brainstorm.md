@@ -40,8 +40,8 @@ Now that you have a better idea of how some popular games are constructed, let's
 * Round 8 (theme): Your game must involve giraffes
   * Zoo escape game - You are a person or a giraffe trying to escape its cage. You play through a puzzle to pick a lock, and the next stage is sneaking past zookeepers.
   * Giraffe simulator - play as a giraffe an do giraffe things like eat and lick your ears. Find a mate and make a giraffe family. When you die, you assume control of your child giraffe. There are also giraffe related minigames like whack a giraffe and giraffe races because they run funny.
-  * Hungry giraffe - you can't win. Youre a hungry giraffe trying to eat all the leaves on a tree. If your stamina goes to 0, you die. If you eat all the leaves on a tree, your neck grows and you move to the next level. Items like tree berries and magical fruits change the gameplay.
+  * Hungry giraffe - you can't win. You're a hungry giraffe trying to eat all the leaves on a tree. If your stamina goes to 0, you die. If you eat all the leaves on a tree, your neck grows and you move to the next level. Items like tree berries and magical fruits change the gameplay.
   * Build buildings based on animal shapes. Theres a limited number of materials that you use to construct the level. If your building stands for 5 seconds, you pass the level.
 * Round 9 (mechanic): Your game must be played without using the touchscreen
   * 
-* Round 10 (mechanic): 
+* Round 10 (mechanic): Your game must use math (arithmetic, algebra, geometry) as the basis for the gameplay
