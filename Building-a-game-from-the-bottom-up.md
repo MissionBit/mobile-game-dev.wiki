@@ -25,7 +25,7 @@ Let's first start by keeping track of the position and velocity of the player. W
 private Vector2 playerPosition;
 private Vector2 playerVelocity;
 ``` 
-These 2 lines state that playerPosition and playerVelocity are both variables which can hold `Vector2` objects (recall that Java is picky when it comes to types, so you have to specify exactly what type each variable is when you declare it). The `private` keyword will come into play later.
+These 2 lines state that playerPosition and playerVelocity are both variables which can hold `Vector2` objects (recall that Java is picky when it comes to types, so you have to specify exactly what type each variable is when you declare it). The `private` keyword will come into play later. You'll also notice that the word `Vector2` is in red in Android Studio. This is because you have to specify which Java packages you want to use in your code, and Android Studio couldn't find the `Vector2` class in any of those packages. With your cursor over the red class name, hit `option` + `enter` to automatically import that class.
 
 You declared those 2 variables, but you still need to assign values to them. Add the following code above the call to `resetGame()` in the `create()` function, which will create the `Vector2` objects.
 ```java
@@ -65,31 +65,104 @@ If you did everything correctly, you should have a game that shows the player at
 
 ***
 ### Adding a platform
-3 add a platform (rectangle)
+The next step is to get a single platform on the screen that you can jump on. First, create a placeholder image for the platform using an image editor, or find one online. Something that is close to 200x20px is ideal for this. Following the code for playerImage, add a declaration for a `platformImage` Texture which loads your platform image. Since the platform is a static object, you won't need to add anything to `updateGame()`, but you will have to add some code to draw the platform in `drawGame()`. Obviously this change will draw the platform, but since there's no code for jumping on platforms, the player will simply fall through the image.
 
+You can get around this by adding an if statement similar to the touchscreen if statement in `updateGame()`. The condition when this jump to occurs is when the player is touching the platform. LibGDX provides a `Rectangle` object which can compute intersections for you. Declare 2 `Rectangle` objects at the top of the class - one called `playerBounds` and one called `platformBounds`, and assign each to a new `Rectangle` object in `create()`. You will have to import the `Rectangle` class from Android Studio, but make sure you import the correct one! It should say 'com.badlogic.gdx.math' next to it.
+
+We will use these rectangle areas to represent the bounds around the player and the platform, and then we can tell when those areas intersect. Add the following code which will set the location and dimensions of each `Rectangle` to match the location and dimensions of the images they accompany:
+```java
+playerBounds.set(width/2, 0, playerImage.getWidth(), playerImage.getHeight());
+platformBounds.set(<platform x coordinate>, <platform y coordinate>, platformImage.getWidth(), platformImage.getHeight());
+```
+Since the player will be moving position frequently, add the following code to the bottom of `updateGame()` so that `playerBounds` is always up to date:
+```java
+playerBounds.setX(playerPosition.x);
+playerBounds.setY(playerPosition.y);
+```
+
+Now you can use the built in functionality of the `Rectangle` class to determine when the player and the platform are intersecting. `playerBounds.overlaps(platformBounds)` will return a boolean value telling you whether the 2 areas overlap at all. Change the code in `updateGame()` so that this overlapping condition will also make the player jump.
+
+If you did it correctly, you should have a solid platform that the player can interact with. 
+ 
 ***
 ### Reorganizing the code
-4 refactor into classes (player and platform)
+The next step is to add multiple platforms, but you might have noticed that doing so would require adding another `platformImage` and `platformBounds` variable for each additional platform you add. Instead, you can turn `Platform` into its own object with an `image` and `bounds` as properties. Then you can move the asset loading into the constructor of `Platform`, and rewrite the code in `create()`, `resetGame()`, `updateGame()`, and `drawGame()` to use the object instead.
+
+Repeat this process and create a `Player` object which has an `image`, `bounds`, `position`, and `velocity`.
+
+Now these objects are a little more organize than before and more importantly, its a lot easier to add more platforms with objects!
 
 ***
 ### Adding multiple platforms
-5 add multiple platforms at different heights
+Now that all the properties of a platform are inside the `Platform` object, its really easy to create an array of `Platform` objects. The syntax for the declaration is
+```java
+private Platform[] platforms;
+```
+and the initialization in `create()` is
+```java
+platforms = new Platform[NUMBER OF PLATFORMS];
+```
+where you can decide how many platforms to have. If you are familiar with Lists, you could also use an ArrayList to keep track of the platforms, which allows you to dynamically change the number of platforms.
+
+Now you have an array/list of platforms, but you need to create the objects! In Java, creating an array of objects doesn't create each object for you. In fact, after creating the `platforms` array, each element will be `null`, which is a special Java value similar to `None` in Python and `nil` in Ruby. 
+
+Write a for loop in `resetGame()` which randomly generates a bunch of platforms. The syntax of a for loop is
+```java
+for (int i = 0; i < 10; i++) {
+  //some code goes here
+}
+```
+You will also find `(float)(Math.random() * X)` useful (a random float from 0 to X) for determining the locations of the platforms.
+
+Finally, you will have to change the code in `updateGame()` to check for overlaps between any platform and the player, and `drawGame()` to draw all the platforms. Once that is complete, you should have a rudimentary level generator for your game!
 
 ***
+### Accelerometer control
+LibGDX also makes it very easy for you to use the accelerometer in your game. `Gdx.input.getAccelerometerX()` will give you an accelerometer value that you can use to set the x velocity of the player. Scale the accelerometer value by something around -200, and set that as the new x velocity of the player.
 
-6 add accelerometer control
-
-***
-
-7 add scrolling (camera)
+An optional but probably nice addition would be to make the player wrap around if they jump too far in either direction. You can do that using the modulus operator (% in Java) on the player's x position. When this is working, you have a playable game! Its a little boring because the screen doesn't move up yet, but the game functionality is definitely there. At this point you can remove the tap to jump functionality because your platforms will be working. You might have to add a condition to allow the player to jump on nothing until you get onto the first platform, otherwise the player will immediately begin falling once the game starts.
 
 ***
+### Add a scrolling camera
+In order to make the game interesting, you want to be able to place platforms out of view of the phone screen and scroll up to them once the player reaches them. LibGDX has camera functionality that makes this possible.
 
-8 add scoring (fonts)
+Add the definition for an `OrthographicCamera` object called `camera` with the rest of the instance variables, and then assign it in create like so:
+```java
+camera = new OrthographicCamera(width, height);
+```
+
+In `resetGame()`, you also want to reset the position of the camera. The camera is centered on the screen, so the initial position of the camera should look like this:
+```java
+camera.position.set(width/2, height/2);
+```
+
+In `drawGame()`, you need to add 2 lines which tell libGDX that you want to draw from the perspective of the camera's location. Place the following lines at the beginning of the function:
+```java
+camera.update();
+batch.setProjectionMatrix(camera.combined);
+```
+
+Finally, you will need to add a means for the camera position to change as the player moves up platforms. Try and come up with a way of doing this that only happens after the player jumps on a new platform, and only allows the camera to move up. You can change the position of the camera by setting the value of `camera.position.y`.
+
+If you make sure you have enough platforms that expend past y = `height`, you should start to see them as the camera scrolls up. If you've gotten to here, you've completed the core functionality for the game!
 
 ***
+### Add scoring
+Now in order to display your score, you will need a font. You can download `font.fnt` and `font.png` to your `android/assets` folder from the original libGDX demo here https://github.com/libgdx/libgdx-demo-superjumper/tree/master/android/assets/data. After doing that, you will need to load the fonts just like you loaded the images in `create()`. Declare a `BitmapFont` object named `font`, an `int` named `score`, and load the fonts line so in the `create()` function:
+```java
+font = new BitmapFont(Gdx.files.internal("font.fnt"), Gdx.files.internal("font.png"), false);
+```
+You'll also want to reset `score` to 0 in `resetGame()`.
 
-9 add a menu and win/lose (game states)
+You should get a point for every platform that you have passed, which will require incrementing `score` somehow in `updateGame()`. Then in `drawGame()`, you can use something like
+```java
+font.draw(batch, "" + score, width / 2, camera.position.y + height / 2 - font.getLineHeight());
+```
+to place the score at the top of the screen.
+
+***
+### Add game states and a menu
+Your game starts as soon as you open it, which probably isn't what you want. In order to get around this, you want to add several _states_ for the game. This game can either be showing the menu, playing the game, showing the winning screen, or showing the losing screen. You 
 
 ***
 
