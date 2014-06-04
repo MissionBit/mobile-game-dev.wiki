@@ -43,5 +43,37 @@ Now that you have a better idea of how some popular games are constructed, let's
   * Hungry giraffe - you can't win. You're a hungry giraffe trying to eat all the leaves on a tree. If your stamina goes to 0, you die. If you eat all the leaves on a tree, your neck grows and you move to the next level. Items like tree berries and magical fruits change the gameplay.
   * Build buildings based on animal shapes. Theres a limited number of materials that you use to construct the level. If your building stands for 5 seconds, you pass the level.
 * Round 9 (mechanic): Your game must be played without using the touchscreen
-  * 
+  * Flappy bird controlled with accelerometer
+  * Temple run with accelerometer
+  * Charades/taboo with phone on head
+  * take pictures of something X! with a time limit. First player to get a picture wins.
+  * speaking into a phone to control it - "flip", "horizontal orientation", "shake the phone"
+  * guess what a silhouette of image is by speaking
+  * blow on the phone to direct bubbles around a maze
+  * loudest clap wins
+  * accelerometer controlled labyrinth
+  * blow the 3 little pigs house down
+  * blow a bubble up, and title to avoid obstacles
+  * crazy dog running faster and faster. tilt to control dog
+  * cooking mama on a phone. use accelerometer to shake, pour, mix, etc
+  * whack a mole - every time something appears on the screen, shake to hit it
+  * ddr with accelerometer
+  * light sensor to create a game using darkness
+  * hide in the dark the longest wins
+  * use google maps as a play area
+  * reach historical landmark with gps to get points
+  * bop it using accelerometer and microphone
+  * shake the phone to the rhythm of the music
+  * supermarket sweep - scan items in a grocery store. goal is to ring up largest bill in the time limit.
+  * bump phones with people also playing the bump phones game
+  * egg toss/balloon toss with phone. Most throws in time limit wins.
+  * multiplayer - spin around in circles, person who generates the largest acceleration wins
+  * multiplayer - throw phone from highest height to win
+  * simon says but with notes and singing/humming
+  * multiplayer - use camera to match a given expression. best facial expression wins
+  * multiplayer - record a video clip with you acting out/explaining/being funny to a given topic. clip with most votes wins
+  * multiplayer - most accurate impression or sound effect wins
+  * use accelerometer and microphone to simulate drumming on a flat surface
+  * follow phone instructions - yell song lyrics, walk north, lower the volume on the phone, etc
+  * hot or cold - use gps to find a particular location around you
 * Round 10 (mechanic): Your game must use math (arithmetic, algebra, geometry) as the basis for the gameplay
