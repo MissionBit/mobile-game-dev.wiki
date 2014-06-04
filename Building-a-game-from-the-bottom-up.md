@@ -69,7 +69,7 @@ The next step is to get a single platform on the screen that you can jump on. Fi
 
 You can get around this by adding an if statement similar to the touchscreen if statement in `updateGame()`. The condition when this jump to occurs is when the player is touching the platform. LibGDX provides a `Rectangle` object which can compute intersections for you. Declare 2 `Rectangle` objects at the top of the class - one called `playerBounds` and one called `platformBounds`, and assign each to a new `Rectangle` object in `create()`. You will have to import the `Rectangle` class from Android Studio, but make sure you import the correct one! It should say 'com.badlogic.gdx.math' next to it.
 
-We will use these rectangle areas to represent the bounds around the player and the platform, and then we can tell when those areas intersect. Add the following code which will set the location and dimensions of each `Rectangle` to match the location and dimensions of the images they accompany:
+We will use these rectangle areas to represent the bounds around the player and the platform, and then we can tell when those areas intersect. Add the following code to `resetGame()`, which will set the location and dimensions of each `Rectangle` to match the location and dimensions of the images they accompany:
 ```java
 playerBounds.set(width/2, 0, playerImage.getWidth(), playerImage.getHeight());
 platformBounds.set(<platform x coordinate>, <platform y coordinate>, platformImage.getWidth(), platformImage.getHeight());
