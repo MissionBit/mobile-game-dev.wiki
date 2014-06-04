@@ -18,7 +18,7 @@ Now let's take this game and add some interactivity to it - when you tap the scr
 
 First, for the sake of clarity, rename all occurrences of the `img` variable to `playerImage` so you know what it is you're dealing with.
 
-`Gdx.input.justTouched()` will return a boolean value that tells you whether the screen is being touched or not. Since we want to use this information to influence the player's location, the code that checks for touches should go in the `updateGame()` function. Similarly, the position and velocity of the player are governed by physical rules, so this code should also go in the `updateGame()` function.
+The function call `Gdx.input.justTouched()` will return a boolean value that tells you whether the screen is being touched or not. You use this in an if statement to conditionally run some code when the player taps the screen. Since we want to use this information to influence the player's location, the code that checks for touches should go in the `updateGame()` function. Similarly, the position and velocity of the player are governed by physical rules, so this code should also go in the `updateGame()` function.
 
 Let's first start by keeping track of the position and velocity of the player. We can use the `Vector2` object provided by libGDX to keep track of coordinate pairs (x and y position, and x and y velocity respectively). Add the following properties, or instance variables to your code above the `create()` function definition:
 ```java
