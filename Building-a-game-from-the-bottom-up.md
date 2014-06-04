@@ -162,8 +162,17 @@ to place the score at the top of the screen.
 
 ***
 ### Add game states and a menu
-Your game starts as soon as you open it, which probably isn't what you want. In order to get around this, you want to add several _states_ for the game. This game can either be showing the menu, playing the game, showing the winning screen, or showing the losing screen. You 
+Your game starts as soon as you open it, which probably isn't what you want. In order to get around this, you want to add several _states_ for the game. This game can either be showing the menu, playing the game, showing the winning screen, or showing the losing screen. These are the 4 _states_ of the game, and you can simply use an integer to keep track of which state you are in.
+
+In order to make this work, you'll need to set the state in `resetGame()`, handle touches in `updateGame()` depending on the state (tapping on the menu should start the game, and tapping on the win/lose screen should restart the game), and also drawing screens in `drawGame()` (the menu and win/lose screens can just be displaying text, but the gameplay screen has to draw the player, the platforms, the score, etc)
+
+Once this is in place, you should have a playable, albeit rough game!
 
 ***
-
-10 make it your own
+### Make it your own
+At this point, you're free to do whatever you want with the game. Here are some suggestions:
+  * add sound effects. Look at libGDX example code to see how to load and play sound clips.
+  * use original artwork - come up with a player, platforms, and a background image. if you're feeling really ambitious, you could design your own animations
+  * add items which affect your play
+  * add special platforms which move, crumble, make you jump higher, etc
+  * anything else you want!
