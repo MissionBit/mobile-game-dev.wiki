@@ -40,7 +40,7 @@ playerVelocity.set(0, 0);
 ```
 This will start the player off at the bottom center of the screen with no velocity. Now add a `Vector2` object called `gravity` in the same way that you added `playerPosition` and `playerVelocity`, and set it to (0, -20) in `resetGame()`.
 
-Its important that you have the following line at the top of your `updateGame()` function:
+Its important that you have the following line inside your `updateGame()` function at the top:
 ```java
 float deltaTime = Gdx.graphics.getDeltaTime();
 ````
