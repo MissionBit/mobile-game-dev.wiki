@@ -76,4 +76,36 @@ Now that you have a better idea of how some popular games are constructed, let's
   * use accelerometer and microphone to simulate drumming on a flat surface
   * follow phone instructions - yell song lyrics, walk north, lower the volume on the phone, etc
   * hot or cold - use gps to find a particular location around you
+  * Scavenger Hunt Simulator
+  * a runner where you tilt to move - like Temple Run
+  * Side scroller 
+  * Roulette
+  * bet with voices
+  * Phone shows a picture of a nearby location, player must somehow get to that location
+  * Phone game where players must perform various actions with their phone (ex. shake, yell at it, etc.) and the phone registers things such as volume, # of times shaken, etc.) Whoever has the highest score wins
+  * Phone game where you must be some distance away from other phones playing within the time limit (and hold for a couple seconds)
+  * Game where you met orient your phone in such a position whoever does so first (and holds the position for a couple seconds)
+  * Phone turns screen off and you must walk/jog (can be in place) for some # of steps. Whoever is closest wins.
+  * Phone baseball with motion controls
+  * Truth or Dare with Lie Detector
+  * Just dance with phones
+  * Dragon boat
+  * Earth Quick (mini world) - you shake it to destroy people)
+  * Find the Treasure -  Random location within a mile: go out, run, and find it. Shorter time = bonus points.
+  * Mario with motion - Tilt your phone t move, shake upwards to jump, move down to get into tunnel, etc.)
+  * Alarm - must tilt to exact angle to stop the alarm or other things (shake 100 times)
+  * Jello characters attack you from top of screen, tilt to dodge. Gradually increases speed
+  * Receives sets of instruction to either blow, shake, tilt, or increase/decrease volume
+  * Use front camera to sense movements and dance
+  * Find your phone. - Wearing a device, you turn to face somewhere else. Your friend hides your phone. Based on how close you are from your phone, the device will either beep louder or softer.
+  * Lie Detector - Using the sensor to next to the camera, it can sense your heartbeat. Screen will show a set of questions and friends can ask person holding onto sensor. If they lie, their heart rate will go up and a buzzer noise will sound from the phone. If player lies, punishment wheel will spin and friends will do whatever is said on the punishment wheel
+  * Hot Potato with Phones
+  * Phone Football
 * Round 10 (mechanic): Your game must use math (arithmetic, algebra, geometry) as the basis for the gameplay
+  * tangrams - have levels to answer math problems with different categories. Each level gives you a shape that you can use to fill in the shape. As the game progresses, there are mystery pieces that you can add later
+  * Some guys on top of a building - place a ladder at a particular angle so he doesn't fall
+  * Take a bunch of parabolas and graphs and have a race on top of it/platformer
+  * Fill up 95% of a white canvas using a particular shape with no overlapping
+  * A figure on a clock. The clock moves and you have to jump to stay alive as the hands move.
+  * Ware game - 20 numbers and a number given on top. Use addition/multiplication to combine the numbers and get the goal number. if you clear all the numbers on the board in a certain time limit, you move to the next board with harder numbers.
+  * Candy crush with numbers. you want to add to a particular number using numbers 3 in a row, which clears the numbers.
