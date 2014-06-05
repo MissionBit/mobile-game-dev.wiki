@@ -133,7 +133,7 @@ camera = new OrthographicCamera(width, height);
 
 In `resetGame()`, you also want to reset the position of the camera. The camera is centered on the screen, so the initial position of the camera should look like this:
 ```java
-camera.position.set(width/2, height/2);
+camera.position.set(width/2, height/2, 0);
 ```
 
 In `drawGame()`, you need to add 2 lines which tell libGDX that you want to draw from the perspective of the camera's location. Place the following lines at the beginning of the function:
