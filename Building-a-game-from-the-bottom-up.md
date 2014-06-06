@@ -176,3 +176,25 @@ At this point, you're free to do whatever you want with the game. Here are some 
   * add items which affect your play
   * add special platforms which move, crumble, make you jump higher, etc
   * anything else you want!
+
+***
+### Sound
+You can load a Sound (used for sound effects) like so:
+```java
+Sound sound = Gdx.audio.newSound(Gdx.files.internal("data/mysound.mp3"));
+```
+and you can play the sound effect using
+```java
+sound.play(1.0f);
+```
+
+You can load Music (for background tracks that always play) like so:
+```java
+Music music = Gdx.audio.newMusic(Gdx.files.internal("data/mymusic.mp3"));
+```
+and you can start the music (in `resetGame()`) using
+```java
+music.play();
+```
+
+See https://github.com/libgdx/libgdx/wiki/Sound-effects and https://github.com/libgdx/libgdx/wiki/Streaming-music for pausing, volume control and looping audio.
