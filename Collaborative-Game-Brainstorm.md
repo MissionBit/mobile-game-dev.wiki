@@ -119,3 +119,15 @@ Now that you have a better idea of how some popular games are constructed, let's
   * A figure on a clock. The clock moves and you have to jump to stay alive as the hands move.
   * Ware game - 20 numbers and a number given on top. Use addition/multiplication to combine the numbers and get the goal number. if you clear all the numbers on the board in a certain time limit, you move to the next board with harder numbers.
   * Candy crush with numbers. you want to add to a particular number using numbers 3 in a row, which clears the numbers.
+
+### Round 11 (user group, mechanic, theme): Your game must be dinosaur themed and use the camera in some way. This should be targeted at users 65 and up.
+  * Dino with friends? - you've won a dinosaur farm off a bet and you gamble to make money to feed your dinosaurs. The more money you make, the more you can upgrade your farm. You can sell off your dinosaurs to make money if you lose it all gambling. The camera is used for facial recognition so your dinosaurs will recognize you and see if you are happy. You can also video chat with fellow old gamblers.
+  * Dinosaur as a pet. The dinosaur starts as a baby and grows as you care for it. Camera for video chatting and connecting with your friends. Minigames and other activities with friends. Simple interface with big buttons.
+  * Virtual world with dinosaurs as currency. You take a picture and the camera identifies how old you are. You get younger as you level up. There's minigame where you catch dinosaur's falling teeth and if you take pictures of others you can make them your friends. You can also bake cookies and gamble. If your grandchildren play, they can live in your house and earn extra bonuses. Old people start out being really rich. Dinosaurs can be traded in for youth. If you don't log in for 4 days, you get older and sick.
+  * A town where there are shops that you can buy stuff to customize your pet dinosaur. You can feed your dinosaur, watch it grow, and go on walks with it. You can use the camera to take a picture of places you walk in and make that the background of the game when you walk the dinosaur. There are minigames where you can buy stuff
+
+### Round 12 (mechanics): Your game must involve drawing something on the screen and tactical maneuvering.
+  * Flow free - pick a level you want to play. The game is a maze that is shown for 3 seconds. The maze disappears and you have to draw the path. The lower time is better.
+  * Draw something - you are given a prompt or picture, and you have to draw it. In order to draw, you need to use the accelerometer to move the pencil around.
+  * Tron - you race other players and while you're racing, you leave behind a temporary trail which can cause others to crash. You can swipe or use buttons to control your car. Higher ranks unlock faster cars. The game is a sidescroller so the map moves with you. Each race has an objective (draw this, or have the longest trail)
+  * Racing with other people. You can draw obstacles or items to help you win the game. You have a library of things to draw and your drawings have to match that.
