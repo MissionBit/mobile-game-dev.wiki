@@ -6,5 +6,5 @@ Here's a couple examples:
 *  [Diamond Hollow](http://www.ludumdare.com/compo/ludum-dare-20/?action=preview&uid=4155) - [journal](http://www.ludumdare.com/compo/category/ld-20/?author_name=arkeus)
 * [Hyper Furball](http://www.ludumdare.com/compo/ludum-dare-27/?action=preview&uid=7285) - [journal](http://www.ludumdare.com/compo/category/ld-27/?author_name=ddrkirbyisq)
 *  [Robot Wants Kitty](http://www.ludumdare.com/compo/ludum-dare-16/?action=preview&uid=11) - [journal](http://www.ludumdare.com/compo/category/ld-16-2009/?author_name=hamumu)
-*  [Puzzlejuice](http://puzzlejuicegame.com/) (not a Ludum Dare game, but still interesting)
 *  [The Sun and the Moon](http://www.ludumdare.com/compo/ludum-dare-29/?action=preview&uid=3479) - [journal](http://www.ludumdare.com/compo/category/ld-29/?author_name=managore)
+*  [Puzzlejuice](http://puzzlejuicegame.com/) (not a Ludum Dare game, but still interesting)
