@@ -1,5 +1,5 @@
 * [[Home]]
-* [[Game Design]]
+* Game Design
   * [[Fundamental Game Components]]
   * [[Brainstorming Tips]]
   * [[Collaborative Game Brainstorm]]
