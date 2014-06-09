@@ -33,7 +33,7 @@ Blogging as you are developing the game is a great way for you to keep track of 
 **6. Take note of what you learned.**
 Building on the previous point, you will acquire a lot of knowledge as you build your game. People love hearing about what knowledge and skills you learned and how your learning informs future iterations.
 
-**7. Take pictures/screenshots/screen captures as you go.**
+**7. Take pictures/screenshots/videos/screen captures as you go.**
 Words are great, but pictures and video can make your blog or portfolio piece come alive. Including some multimedia aspect to your postings (i.e. photos and videos) can break up the text a bit and provide another way for your audience to learn about your work. 
 
 **8. Let yourself shine but respect the rules of grammar and spelling.**
