@@ -3,7 +3,7 @@
   * [[Fundamental Game Components]]
   * [[Brainstorming Tips]]
   * [[Collaborative Game Brainstorm]]
-* [[Tutorials & Walkthroughs]]
+* Tutorials & Walkthroughs
   * [[Setup Git]]
   * [[Push Your First Android Game]]
   * [[Building a game from the bottom up]]
