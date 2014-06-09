@@ -7,6 +7,7 @@
   * [[Setup Git]]
   * [[Push Your First Android Game]]
   * [[Building a game from the bottom up]]
+  * [[Methods within Games]]
 * [[Blogging]]
   * [[Blogging Documentation Tips]]
   * [[Game & Blog Inspiration]]
