@@ -220,3 +220,34 @@ Now that you have a better idea of how some popular games are constructed, let's
   * hotel manager in SF
 
 ### Round 16 (theme): Your game must promote healthy habits
+ * Cooking Healthy - cooking game with healthy foods and recipes
+ * Guess which food is healthier
+ * Trivia Fight - last one to answer the question correctly = 10 push-ups
+ * Catch the cheater
+ * FDA crackdown
+ * Run with pictures
+ * How to eat Bananas - learn tactics to open bananas; banana coupons; banana recipes; proper way to eat bananas
+ * League of Legends Push-ups - 20 push-ups during loading screen or get disconnected
+ * Grocery Sim - check price and nutrition of food/item
+ * What if [insert bad thing here] ? - Show you consequences through game
+ * Tips for a healthy and honest relationship
+ * make juice
+ * brainstorming game - find a topic and it provides a timer and other useful tools.
+ * Organic farming
+ * recovering crack addict
+ * Raise baby, give it healthy foods, make it exercise, etc.
+ * promote positive attitude
+ * math arena
+ * brain exercise - help you exercise your brain on your phone; memory games, math, etc. 
+ * Life cycle - choose the best options --> avoid bad decisions
+ * The more distance you run (in real life), the more resources you get
+ * Dating Sim - If you have bad habits you start to lose your partner
+ * Counting calories - if you stay in range recommended --> rewards
+ * An alarm that only turns off when you get out and run
+ * Pill Counter Game - Pharmacist uses the phone to scan prescriptions; guess what pills you need to take and it corrects you
+ * Imaginary Killer - Imaginary Killer chasing you; you are running
+ * Make healthy smoothies and salads
+ * Farmville with health checks
+ * Exercise log - keep track of how much you exercise; get off your laziness to go to the gym
+Changes depends on what you ate + exercise; too much Cal = fat; not enough Cal = Dies/side
+ * Self check-up - See if you have any of the chosen diseases: Herpes, gonorrhea, cold, flu, etc.; find symptoms of the sicknesses; learn to prevent; encourage others.
