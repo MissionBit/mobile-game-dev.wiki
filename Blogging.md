@@ -1,0 +1,1 @@
+Building your game will be a lengthy process, so documenting it will help you keep track of your progress and share what you've learned. We'll be using [Medium](https://medium.com/mission-bit) to organize all of the blogs.  Some blogs to use as inspiration can be found at [[Blogging Inspiration]].
