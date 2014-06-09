@@ -151,7 +151,31 @@ Now that you have a better idea of how some popular games are constructed, let's
   * walk/climb a mountain by choosing the easiest path
   * tilt controlled frogger
   * survive onslaught of projectiles by dodging and destroying
+
 ### Round 14 (theme): Your game must involve using clothes
+  * find clothes in a messy closet
+  * make clothes from cloth and buttons
+  * "farm" clothes?
+  * fill out orders for customers who want particular clothes
+  * catch the falling clothes on laundry day. the more you have, the slower you get. dump the clothes in the washing machine to get points and speed up
+  * use clothes to help person with fever/cold reach optimal temperature
+  * retail rush on clothes - spend the most money
+  * guess the designer/style/fabric of clothes
+  * try different types of sewing stitches
+  * collect as many different kinds of clothes as you can
+  * dress a celebrity - choose a celeb and make your own clothes or buy clothes for them to wear
+  * find the fake/knockoff brand
+  * find clothes that have special powerups - invisibility, skinnier, fatter, taller, shorter
+  * dress up game
+  * buy and sell clothes to make money. with enough money, launch your own brand and expand as a fashion empire
+  * stain remover
+  * hang clothes on a wire/hanger
+  * learn how to say different kinds of clothes in different languages
+  * bejeweled but match shirt, pants, shoes to make a triplet
+  * grow sheep to harvest wool to make cotton to sew clothes and sell for money
+  * draw your own clothes with your own designs
+  * clothes store manager - manage and plan sales of clothes in the store
+  * run dry cleaning shop and buy new equipment
 
 ### Round 15 (theme): Your game must be related to San Francisco
 
