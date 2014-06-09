@@ -22,6 +22,7 @@ https://docs.google.com/a/missionbit.com/spreadsheets/d/1fbh7O8OnMg28HC43v9oQ06T
 
 ###Resources and Links
 * [libGDX wiki](https://github.com/libgdx/libgdx/wiki)
+* [libGDX JavaDoc](http://libgdx.badlogicgames.com/nightlies/docs/api/)
 * [Mission Bit Game Dev IRC channel](http://webchat.freenode.net/?channels=missionbitgamedev)
 * [Piazza](http://piazza.com/mission_bit/summer2014/mgd) - you should have gotten an invitation to join the class
 * Your instructors and mentors
