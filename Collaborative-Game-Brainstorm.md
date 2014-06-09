@@ -178,5 +178,45 @@ Now that you have a better idea of how some popular games are constructed, let's
   * run dry cleaning shop and buy new equipment
 
 ### Round 15 (theme): Your game must be related to San Francisco
+  * play as emergency personnel (SFPD) and respond to various emergencies
+  * GTA SF
+  * skydiving from transamerica building
+  * dirty harry killer hunt
+  * bridge runner
+  * play as a robber in SF and buy new equipment
+  * play as an SF realtor
+  * take pictures of SF attractions
+  * race for shortest path from A to B
+  * try to get on muni - points if you don't pay and don't get kicked off
+  * play as an SF news reporter
+  * Assassin's creed SF
+  * make chocolate at Ghirardelli factory
+  * you dropped your keys down the drain and you have to go into the ocean to retrieve them
+  * play as a construction worker in SF
+  * trip to alcatraz
+  * play as a park ranger and clean up park, water plants, maintain trails, etc
+  * play as SF building hugger
+  * blow all of the fog away
+  * uber/lyft simulator
+  * protect the rainbow flag
+  * survive an earthquake in SF
+  * race through different venues in SF
+  * play as SF giants
+  * SFavenger hunt - find landmarks and iconic restaurants and bars
+  * SimCity SF
+  * BART driving simulator
+  * race friends through randomly generate route in SF
+  * build skyscrapers for new software engineers to gentrify
+  * downtown SF parkour
+  * chinatown restaurant manager
+  * squash the startup
+  * deal or no deal - chinatown edition
+  * cable car racer
+  * gay rights protester - stake out and protest for points
+  * muni strike simulator - achieve highest citywide anger level
+  * 49ers football simulator
+  * college student at SF state simulator
+  * fingerzilla - tap phone to destroy SF by earthquake
+  * hotel manager in SF
 
 ### Round 16 (theme): Your game must promote healthy habits
