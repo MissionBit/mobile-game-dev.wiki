@@ -131,3 +131,5 @@ Now that you have a better idea of how some popular games are constructed, let's
   * Draw something - you are given a prompt or picture, and you have to draw it. In order to draw, you need to use the accelerometer to move the pencil around.
   * Tron - you race other players and while you're racing, you leave behind a temporary trail which can cause others to crash. You can swipe or use buttons to control your car. Higher ranks unlock faster cars. The game is a sidescroller so the map moves with you. Each race has an objective (draw this, or have the longest trail)
   * Racing with other people. You can draw obstacles or items to help you win the game. You have a library of things to draw and your drawings have to match that.
+
+### Round 13 (mechanics): Your game must use the accelerometer as the primary means of controlling the avatar.
