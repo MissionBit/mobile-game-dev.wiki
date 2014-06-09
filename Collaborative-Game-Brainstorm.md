@@ -133,7 +133,24 @@ Now that you have a better idea of how some popular games are constructed, let's
   * Racing with other people. You can draw obstacles or items to help you win the game. You have a library of things to draw and your drawings have to match that.
 
 ### Round 13 (mechanics): Your game must use the accelerometer as the primary means of controlling the avatar
-
+  * move ball around maze and dodge axes. You use the phone as a steering wheel and view the maze top-down
+  * tilt screen to wash away dirty spots
+  * flight simulator
+  * ball rolling down hill with obstacles
+  * tightrope walking over a giant gap between cliffs
+  * pacman controlled with wrist motions
+  * use phone as ping pong paddle
+  * maze runner game with obstacles
+  * display tennis on large screen and use phone as tennis racket
+  * cooking game - use accelerometer to wash, chop, mix, and prepare food
+  * catch food with mouth
+  * reverse fruit ninja - avoid knives as a falling fruit
+  * virtual paddle ball
+  * tilt to reach destination in space, avoiding black holes, fans, and asteroids
+  * swing around like tarzan, timing movements to not fall
+  * walk/climb a mountain by choosing the easiest path
+  * tilt controlled frogger
+  * survive onslaught of projectiles by dodging and destroying
 ### Round 14 (theme): Your game must involve using clothes
 
 ### Round 15 (theme): Your game must be related to San Francisco
