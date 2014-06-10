@@ -351,3 +351,62 @@ Changes depends on what you ate + exercise; too much Cal = fat; not enough Cal =
   * scrabble like game where bigger words give you better stats
 
 ### Round 19 (theme): Your game must involve cats
+  * Cat Search: Where's Pusheen?
+  * Cat jumping on trees, avoiding firemen
+  * (angry) cat bath
+  * cat trying to chase little people (secret of Arietty story)
+  * Cat Dance: get the cat to move the right way 
+  * Cat battling monsters
+  * Cat tower builder
+  * firefighter saves cat from the tree (save as many cats as you can in 1 min)
+  * cat + dog fight
+  * cat catching fish
+  * save the cat from the tall tree
+  * Cat 2048 (+1)
+  * 9 Lives - got through levels, survive as long as you can
+  * please the cats
+  * cat scratching yarn
+  * cat chasing laser
+  * cat drinking milk (drink as fast as possible)
+  * Quiz questions: what kind of cat are you?
+  * mouse trying to run away from a cat
+  * get your cat to take a bath
+  * Tom and Jerry game (+2)
+  * cat pet simulator
+  * cat in a maze
+  * cat being lazy
+  * cat chasing mouse
+  * Cat Runner: running as a cat to try and catch the mouse but also avoid the chasing dog
+  * fat cat adventures
+  * Catwoman vs. Batman
+  * Cat-simulator
+  * Cat RPG
+  * Cat tower defense
+  * Cat shelter work
+  * Cat belly rub
+  * Cat attacking dog
+  * Cat town
+  * Cat knowledge Quiz
+  * Cat running away from dog 
+  * Bullying cats
+  * Grumpy Cat Plays Pokemon - HTML based MMO Pokemon - Character controlled by players' chat 
+  * Cat food eating game - click to eat as fast as you can
+  * Pet a cat
+  * Kitty plays hide and seek.
+  * Cat City - with Catsco
+  * Pet the cat til it explodes
+  * Cat Trapper - a cat platformer where you hop around trying to catch the mouse 
+  * Drug a cat
+  * Which Cat is Fatter
+  * Dogs vs. Cats
+  * Find the cat - it's hidden somewhere in the level
+  * Try to put the cat into the tub
+  * Alien Cat Invasion
+  * Cat explorer - go around the city finding cat treasures
+  * Taking care of a cat
+  * Create music with "meows"
+  * Cat mimicker - mimic a cat; different cat meows
+  * Cat safari (with lions/tigers)
+  * Catlateral damage
+  * Crazy Cat Lady Simulator
+  * Cat book - a game about cats using social media... and ruling the world
