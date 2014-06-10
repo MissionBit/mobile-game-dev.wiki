@@ -220,34 +220,102 @@ Now that you have a better idea of how some popular games are constructed, let's
   * hotel manager in SF
 
 ### Round 16 (theme): Your game must promote healthy habits
- * Cooking Healthy - cooking game with healthy foods and recipes
- * Guess which food is healthier
- * Trivia Fight - last one to answer the question correctly = 10 push-ups
- * Catch the cheater
- * FDA crackdown
- * Run with pictures
- * How to eat Bananas - learn tactics to open bananas; banana coupons; banana recipes; proper way to eat bananas
- * League of Legends Push-ups - 20 push-ups during loading screen or get disconnected
- * Grocery Sim - check price and nutrition of food/item
- * What if [insert bad thing here] ? - Show you consequences through game
- * Tips for a healthy and honest relationship
- * make juice
- * brainstorming game - find a topic and it provides a timer and other useful tools.
- * Organic farming
- * recovering crack addict
- * Raise baby, give it healthy foods, make it exercise, etc.
- * promote positive attitude
- * math arena
- * brain exercise - help you exercise your brain on your phone; memory games, math, etc. 
- * Life cycle - choose the best options --> avoid bad decisions
- * The more distance you run (in real life), the more resources you get
- * Dating Sim - If you have bad habits you start to lose your partner
- * Counting calories - if you stay in range recommended --> rewards
- * An alarm that only turns off when you get out and run
- * Pill Counter Game - Pharmacist uses the phone to scan prescriptions; guess what pills you need to take and it corrects you
- * Imaginary Killer - Imaginary Killer chasing you; you are running
- * Make healthy smoothies and salads
- * Farmville with health checks
- * Exercise log - keep track of how much you exercise; get off your laziness to go to the gym
+  * Cooking Healthy - cooking game with healthy foods and recipes
+  * Guess which food is healthier
+  * Trivia Fight - last one to answer the question correctly = 10 push-ups
+  * Catch the cheater
+  * FDA crackdown
+  * Run with pictures
+  * How to eat Bananas - learn tactics to open bananas; banana coupons; banana recipes; proper way to eat bananas
+  * League of Legends Push-ups - 20 push-ups during loading screen or get disconnected
+  * Grocery Sim - check price and nutrition of food/item
+  * What if [insert bad thing here] ? - Show you consequences through game
+  * Tips for a healthy and honest relationship
+  * make juice
+  * brainstorming game - find a topic and it provides a timer and other useful tools.
+  * Organic farming
+  * recovering crack addict
+  * Raise baby, give it healthy foods, make it exercise, etc.
+  * promote positive attitude
+  * math arena
+  * brain exercise - help you exercise your brain on your phone; memory games, math, etc. 
+  * Life cycle - choose the best options --> avoid bad decisions
+  * The more distance you run (in real life), the more resources you get
+  * Dating Sim - If you have bad habits you start to lose your partner
+  * Counting calories - if you stay in range recommended --> rewards
+  * An alarm that only turns off when you get out and run
+  * Pill Counter Game - Pharmacist uses the phone to scan prescriptions; guess what pills you need to take and it corrects you
+  * Imaginary Killer - Imaginary Killer chasing you; you are running
+  * Make healthy smoothies and salads
+  * Farmville with health checks
+  * Exercise log - keep track of how much you exercise; get off your laziness to go to the gym
 Changes depends on what you ate + exercise; too much Cal = fat; not enough Cal = Dies/side
- * Self check-up - See if you have any of the chosen diseases: Herpes, gonorrhea, cold, flu, etc.; find symptoms of the sicknesses; learn to prevent; encourage others.
+  * Self check-up - See if you have any of the chosen diseases: Herpes, gonorrhea, cold, flu, etc.; find symptoms of the sicknesses; learn to prevent; encourage others.
+
+### Round 17 (theme): Your game must involve food
+  * butterfingers - try to pick up food covered in butter
+  * guess the calorie count for foods
+  * hunt for food on a deserted island to survive
+  * food ninja - swipe to cut foods and land in stomach
+  * eat cockroaches for points
+  * squirt juice at people
+  * serve as a chef in a restaurant
+  * get as many cups of ice cream as you can in 30 minutes
+  * food delivery game
+  * 2 food 1 word
+  * chew the food and throw in mouth
+  * farming?
+  * run your own bakery or diner
+  * make the grosses cafeteria food
+  * steal food
+  * decorate the cake according to orders
+  * catch the falling fruits
+  * make your own desserts and sell them
+  * make biggest weight gain in a month
+  * hunt for pizza during a zombie apocalypse
+  * guard your food and don't let other teams eat it
+  * build and run a hot dog factory
+  * put the food in the right food group
+  * pizza/bun/noodle eating contest
+  * fast food themed candy crush
+  * fruits vs vegetables - pick a side and fight eachother
+  * food war - use food and create recipes like the peashooter gun
+  * ice cream stack game
+  * make the healthiest meal given ingredients
+  * create pretty food dishes for a show
+  * feed the monster
+  * dress up your food
+  * steal food from refrigerator late at night
+  * stretch bubble gum as long as you can
+  * paint fruits
+  * food fight at school
+  * random food combiner
+  * snow eating game
+  * eat food in least amount of bites
+  * guess ingredients for recipe
+  * charlie and the chocolate factory - willy wonka disappears and you have to run the factory
+  * peel string cheese as thin as possible
+  * eat as much as you can at a buffet without exploding
+  * drive and freeway and try to eat without crashing
+  * build tallest structure using spaghetti sticks and marshmallows
+  * fight with fruits that have different effects
+  * racing game where fuel is made from food and has different effects
+  * cooking mama but use more of phone features
+  * eat all the fruit snacks but throw the orange ones at people
+  * try to rack up largest grocery bill
+  * make donuts from scratch
+  * peel a banana and make your own kingdom out of it
+  * save the mushroom kingdom by making pizza
+  * cereal killer - avoid being killed by cereal mascots
+  * try to cut food as fast as possible without cutting your fingers
+  * runner game where you collect bananas
+  * megajump with sushi and fruits, etc
+  * work as a restaurant manager
+  * cook for a baby and try to make her not cry
+  * be a food critic and rate different restaurants
+
+### Round 18 (theme): Your game must involve words
+
+
+### Round 19 (theme): Your game must involve cats
+
