@@ -28,3 +28,4 @@ https://docs.google.com/a/missionbit.com/spreadsheets/d/1fbh7O8OnMg28HC43v9oQ06T
 * Your instructors and mentors
 * Your peers
 * Google & StackOverflow!
+* [Ludum Dare tools](http://www.ludumdare.com/compo/tools/)
