@@ -315,7 +315,39 @@ Changes depends on what you ate + exercise; too much Cal = fat; not enough Cal =
   * be a food critic and rate different restaurants
 
 ### Round 18 (theme): Your game must involve words
-
+  * anagramaster - combine words to create anagrams
+  * word search with friends
+  * find the word with the most syllables from a list
+  * come up with 50 words from a category
+  * sudoku with letters
+  * one of these words is not like the others
+  * find hidden words in a picture
+  * puzzles & dragons but make words instead
+  * try to memorize the longest string of letters
+  * draw something dictionary edition
+  * pictionary
+  * hangman
+  * falling letters make words like tetris
+  * word search
+  * find synonyms of a word from a list
+  * insults with friends
+  * insta memogram
+  * cast a spell (hangman)
+  * word conductor - finish the word
+  * synonym dash
+  * find misspelt words
+  * shooting game where you aim at targets by spelling out their names
+  * guess the candy
+  * speed typing
+  * fill in the missing letter
+  * type words to control car
+  * guess what obscure words mean
+  * summarize a random short paragraph
+  * build buildings with letters
+  * 2049 with letters
+  * fighting game where you fight with big words
+  * word search creator
+  * fighting game where you have to type out a move's name to use it
+  * scrabble like game where bigger words give you better stats
 
 ### Round 19 (theme): Your game must involve cats
-
