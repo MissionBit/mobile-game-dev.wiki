@@ -21,6 +21,8 @@ https://docs.google.com/a/missionbit.com/spreadsheets/d/1fbh7O8OnMg28HC43v9oQ06T
 * Collaborate and help eachother build the best games possible
 
 ###Resources and Links
+* [Java cheatsheet](http://introcs.cs.princeton.edu/java/11cheatsheet/)
+* [Java 6 JavaDoc](http://docs.oracle.com/javase/6/docs/api/)
 * [libGDX wiki](https://github.com/libgdx/libgdx/wiki)
 * [libGDX JavaDoc](http://libgdx.badlogicgames.com/nightlies/docs/api/)
 * [Mission Bit Game Dev IRC channel](http://webchat.freenode.net/?channels=missionbitgamedev)
