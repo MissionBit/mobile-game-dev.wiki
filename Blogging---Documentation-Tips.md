@@ -1,6 +1,6 @@
 # Blogging + Documentation Tips
 
-Documenting your progress and process is a great tool for building your game and eventually your portfolio. Using simple blogging platforms such as Wordpress or Tumblr can be an easy way to keep track of your progress and eventually turn it into a portfolio piece. 
+Documenting your progress and process is a great tool for building your game and eventually your portfolio. Using simple blogging platforms such as [Wordpress](http://www.wordpress.com) or [Tumblr](http://www.tumblr.com) can be an easy way to keep track of your progress and eventually turn it into a portfolio piece. 
 
 **1. Know your audience.**
 Writing is a form of communication, so figure out who your audience is and what information you want to convey to them. If your audience consists of mainly game developers, your postings might include more technical information as compared to if your audience consists of mainly game enthusiasts, your postings might include more information on the different features and how it compares to other games. Your audience will help determine the tone of your writing as well.
