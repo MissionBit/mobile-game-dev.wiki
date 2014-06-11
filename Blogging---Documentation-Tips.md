@@ -11,6 +11,7 @@ When people are looking at your posts or portfolio pieces, they do not want to r
 **3. Be specific.**
 When you are providing descriptions or examples, be specific in what you say.
 > BAD: "And then I made the game interesting."
+
 >GOOD: "And then I added an extra wobbly platform at the end to make it more interesting for the player."
 
 **4. Have structure to your postings.**
