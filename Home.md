@@ -30,12 +30,3 @@ https://docs.google.com/a/missionbit.com/spreadsheets/d/1fbh7O8OnMg28HC43v9oQ06T
 * Your instructors and mentors
 * Your peers
 * Google & StackOverflow!
-
-####Game and Art Resources
-* [Ludum Dare tools](http://www.ludumdare.com/compo/tools/) - a bunch of tools for creating sprites, tiles, music, 3d models, and various other things
-* [OpenGameArt.org](http://opengameart.org/) - lots of free to use artwork
-  * User [kenney](http://opengameart.org/users/kenney?page=1) has a lot of good platformer artwork
-* [DawnBringer 16 color palette](http://www.pixeljoint.com/forum/forum_posts.asp?TID=12795) - a 16 color palette designed for high contrast and brightness
-* [Oryx's LOFI spritesheet](http://forums.tigsource.com/index.php?topic=8970.0) - a huge set of sprites used by many popular games
-* [Glitch the Game public domain assets](http://www.glitchthegame.com/public-domain-game-art/) - all game assets were released for public usage
-* 
