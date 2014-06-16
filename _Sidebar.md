@@ -9,6 +9,7 @@
   * [[Building a game from the bottom up]]
   * [[Methods within Games]]
 * [[Development Resources]]
+* [[Game Development]]
 * [[Blogging]]
   * [[Blogging Documentation Tips]]
   * [[Game & Blog Inspiration]]
