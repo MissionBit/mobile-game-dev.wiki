@@ -8,6 +8,7 @@
   * [[Push Your First Android Game]]
   * [[Building a game from the bottom up]]
   * [[Methods within Games]]
+  * [[Working In Teams With Git]]
 * [[Development Resources]]
 * [[Game Deliverables]]
 * [[Blogging]]
