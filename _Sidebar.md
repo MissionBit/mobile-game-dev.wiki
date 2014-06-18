@@ -11,6 +11,10 @@
   * [[Working In Teams With Git]]
 * [[Development Resources]]
 * [[Game Deliverables]]
+* Games
+  * [[MontyRPG]]
+  * [[Snail Assalt]]
+  * [[Swipe RPG]]
 * [[Blogging]]
   * [[Blogging Documentation Tips]]
   * [[Game & Blog Inspiration]]
