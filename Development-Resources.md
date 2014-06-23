@@ -6,3 +6,4 @@
 * [Oryx's LOFI spritesheet](http://forums.tigsource.com/index.php?topic=8970.0) - a huge set of sprites used by many popular games
 * [Glitch the Game public domain assets](http://www.glitchthegame.com/public-domain-game-art/) - all game assets were released for public usage
 * [Tiled map editor](http://www.mapeditor.org/) - used by many platformers and RPGs to design levels
+  * [Tiled platformer overview (Javascript)](http://codeincomplete.com/posts/2013/6/2/tiny_platformer_revisited/)
