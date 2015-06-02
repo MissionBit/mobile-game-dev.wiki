@@ -6,6 +6,7 @@
 * Tutorials & Walkthroughs
   * [[Setup Git]]
   * [[Push Your First Android Game]]
+  * [[Public Speaking Cheat Sheet]]
   * [[Building a game from the bottom up]]
   * [[Methods within Games]]
   * [[Working In Teams With Git]]
