@@ -12,6 +12,7 @@
   * [[Working In Teams With Git]]
 * [[Development Resources]]
 * [[Game Deliverables]]
+* [[Hack SF]]
 * Games
   * [[MontyRPG]]
   * [[Snail Assalt]]
