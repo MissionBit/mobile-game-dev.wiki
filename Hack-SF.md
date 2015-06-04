@@ -25,11 +25,12 @@ You cannot speak to people that you never met before today
 
 
 
-## ** App Requirements: 150 pts**
-Multiple Activity Pages
-Connection to an online webpage
-Images of the Neighborhood you visited
-Sound usage (an interview, some sort of noise when looking at the images, the sounds of construction in a busy neighborhood to elude to the change that neighborhood is experiencing, etc.;)
+## ** App/WebPage Requirements: 150 pts**
+Complexity: How in complex is your piece. (50 pts)
+Appearance: How well does your creation look? Does it have flare? (30 pts)
+Originality of your app as a solution to your neighborhoods problem (40 pts)
+References to the Neighborhood you visited (Images, Maps, restaurant names) (30 pts)
+BONUS: Sound usage (an interview, some sort of noise when looking at the images, the sounds of construction in a busy neighborhood to elude to the change that neighborhood is experiencing, etc.;) (10pts)
 
 ## ** Presentation Parameters: 50pts**
 General Guidelines
