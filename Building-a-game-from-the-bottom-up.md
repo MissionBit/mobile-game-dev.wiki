@@ -129,7 +129,7 @@ The next step is to add multiple platforms, but you might have noticed that doin
 
 Instead, you can turn `Platform` into its own object with an `image` and `bounds` as properties. Then you can move the asset loading into the constructor of `Platform`, and rewrite the code in `create()`, `resetGame()`, `updateGame()`, and `drawGame()` to use the object instead.
 
-Let's create a new Java file in the same directory as your `Megajumper` file and call it `Player`. Inside the file, we are going to write the `Player` class like so:
+Let's create a new Java file in the same directory as your `Megajumper` file and call it `Platform`. Inside the file, we are going to write the `Platform` class like so:
 ```java
 package com.missionbit.megajumper;
 
