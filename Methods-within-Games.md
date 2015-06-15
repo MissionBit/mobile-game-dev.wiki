@@ -16,7 +16,6 @@
 
 ***
 
-
 `updateGame()`
 * process user inputs
 
